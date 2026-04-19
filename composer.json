@@ -1,0 +1,14 @@
+{
+    "name": "student-management/admin-panel",
+    "description": "Student Management Admin Panel",
+    "type": "project",
+    "require": {
+        "phpmailer/phpmailer": "6.8",
+        "setasign/fpdf": "^1.8.6"
+    },
+    "authors": [
+        {
+            "name": "Antigravity"
+        }
+    ]
+}
